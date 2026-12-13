@@ -59,7 +59,7 @@ jobs:
     - name: go vorbereiten
       uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
       with:
-        go-version: '1.27.4'
+        go-version: '1.27.5'
     - name: Vars setzen
       id: vars
       run: echo "tag=${GITHUB_REF#refs/*/}" >> $GITHUB_OUTPUT
